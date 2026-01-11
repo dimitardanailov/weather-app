@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Workspace/github/PostgreSQL-playground/front-end/src/components/Button/Button.module.css"],"sourcesContent":[".button {\n  padding: 0.5rem 1rem;\n  background-color: #0070f3;\n  color: white;\n  border: none;\n  border-radius: 4px;\n  cursor: pointer;\n}\n"],"names":[],"mappings":"AAAA"}}]
+}

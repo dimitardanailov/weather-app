@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "target": "es2022",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "incremental": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "#config": ["./src/config/index.ts"],
+      "#helpers": ["./src/helpers/index.ts"],
+      "#contants": ["./src/contants/index.ts"],
+      "#db": ["./src/prisma.ts"],
+      "#mocks": ["./src/tests/mocks/index.ts"],
+      "#routes": ["./src/routes/index.ts"],
+      "controllers/*": ["./src/controllers/*"],
+      "models/*": ["./src/models/*"]
+    }
+  },
+  "exclude": ["./node_modules"]
+}

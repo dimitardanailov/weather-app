@@ -1,0 +1,19 @@
+.header {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+
+  color: #333;
+}
+
+.cityItem {
+  display: flex;
+
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #000;
+
+  transition: box-shadow 0.3s ease;
+  width: 100%;
+}

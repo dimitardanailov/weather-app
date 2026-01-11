@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///Users/ddanailov/Workspace/github/PostgreSQL-playground/front-end/src/components/TextInput/TextInput.module.css"],"sourcesContent":[".input {\n  position: relative;\n  width: 100%;\n  padding: 1rem 0;\n}\n"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 8, "column": 0}, "map": {"version":3,"sources":["file:///Users/ddanailov/Workspace/github/PostgreSQL-playground/front-end/src/app/pages/HomePage/HomePage.module.css"],"sourcesContent":[".container {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  min-height: 100vh;\n  padding: 2rem;\n  background-color: #f5f5f5;\n\n  gap: 1rem;\n}\n"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 20, "column": 0}, "map": {"version":3,"sources":["file:///Users/ddanailov/Workspace/github/PostgreSQL-playground/front-end/src/components/Button/Button.module.css"],"sourcesContent":[".button {\n  padding: 0.5rem 1rem;\n  background-color: #0070f3;\n  color: white;\n  border: none;\n  border-radius: 4px;\n  cursor: pointer;\n}\n"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///Users/ddanailov/Workspace/github/PostgreSQL-playground/front-end/src/components/Cities/Cities.module.css"],"sourcesContent":[".header {\n  font-size: 2rem;\n  font-weight: bold;\n  margin-bottom: 1rem;\n\n  color: #333;\n}\n\n.cityItem {\n  display: flex;\n\n  padding: 1rem;\n  border: 1px solid #ddd;\n  border-radius: 8px;\n  background-color: #000;\n\n  transition: box-shadow 0.3s ease;\n  width: 100%;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;AAQA"}}]
+}

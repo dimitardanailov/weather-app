@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Workspace/github/PostgreSQL-playground/front-end/src/components/Cities/Cities.module.css"],"sourcesContent":[".header {\n  font-size: 2rem;\n  font-weight: bold;\n  margin-bottom: 1rem;\n\n  color: #333;\n}\n\n.cityItem {\n  display: flex;\n\n  padding: 1rem;\n  border: 1px solid #ddd;\n  border-radius: 8px;\n  background-color: #000;\n\n  transition: box-shadow 0.3s ease;\n  width: 100%;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;AAQA"}}]
+}

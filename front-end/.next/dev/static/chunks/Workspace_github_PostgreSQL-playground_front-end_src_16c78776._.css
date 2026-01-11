@@ -1,0 +1,19 @@
+/* [project]/Workspace/github/PostgreSQL-playground/front-end/src/components/TextInput/TextInput.module.css [app-client] (css) */
+.TextInput-module__cv3ruW__input {
+  width: 100%;
+  padding: 1rem 0;
+  position: relative;
+}
+
+/* [project]/Workspace/github/PostgreSQL-playground/front-end/src/app/pages/HomePage/HomePage.module.css [app-client] (css) */
+.HomePage-module__YoC8EG__container {
+  background-color: #f5f5f5;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+}
+
+/*# sourceMappingURL=Workspace_github_PostgreSQL-playground_front-end_src_16c78776._.css.map*/

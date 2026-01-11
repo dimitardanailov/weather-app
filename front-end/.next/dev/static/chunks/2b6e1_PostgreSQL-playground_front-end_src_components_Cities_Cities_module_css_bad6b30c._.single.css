@@ -1,0 +1,19 @@
+/* [project]/Workspace/github/PostgreSQL-playground/front-end/src/components/Cities/Cities.module.css [app-client] (css) */
+.Cities-module__CAd_pG__header {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.Cities-module__CAd_pG__cityItem {
+  background-color: #000;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  padding: 1rem;
+  transition: box-shadow .3s;
+  display: flex;
+}
+
+/*# sourceMappingURL=2b6e1_PostgreSQL-playground_front-end_src_components_Cities_Cities_module_css_bad6b30c._.single.css.map*/
